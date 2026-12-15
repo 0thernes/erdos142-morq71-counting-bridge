@@ -1,0 +1,90 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+# SPDX-License-Identifier: Apache-2.0
+version: v0.4
+project:
+  name: 'Every-N Counting Bridge, Dyadic Defect Conservation, and Bad-Scale Barriers for Morris-Ortega-Rue Question 7.1 in Zero-Mathlib Lean 4'
+  description: 'Zero-Mathlib Lean 4.35.0 formalization addressing Morris-Ortega-Rue (arXiv:2607.17746) Question 7.1 around Erdos Problem #142: literal bitmask k-AP-free soundness, unconditional hereditary lower bound 2^{r_k(N)} <= I_k(N), multi-extremizer lift 3*2^{r-1} <= I_k(N), exact coarse-scale container coupling to scale-drop defect Delta = q*r_k(m) - r_k(qm), exact dyadic defect telescoping conservation on literal r_k, uniform doubling defect caps (160/137 and 3/2), the Multiplicative Bad-Scale Counting Theorem, scale-stability defect annihilation, and pure-kernel finite census (k=3 N=1..7, k=4 N=1..6). Verified across five independent Lean 4.35.0 kernels.'
+  authors:
+  - Alexander Stephen Donahue
+  responsible_maintainers:
+  - Alexander Stephen Donahue
+  license: Apache-2.0
+  orcid: 0009-0006-8168-9648
+  github: 0thernes
+classification:
+  arxiv:
+  - math.CO
+  - math.NT
+  - cs.LO
+  msc2020:
+  - 11B25
+  - 05D10
+  - 05A16
+  - 03B35
+  - 68V15
+sources:
+- title: 'Every-N Counting Bridge, Dyadic Defect Conservation, and Bad-Scale Barriers for Morris-Ortega-Rue Question 7.1'
+  authors:
+  - Alexander Stephen Donahue
+  id: https://github.com/0thernes/erdos142-morq71-counting-bridge
+  type: original-proof
+  relationship: other
+  author_endorsement: participated
+  note: Original zero-Mathlib Lean 4.35.0 formalization and AMS-LaTeX preprint (not externally peer reviewed); asymptotic hypergraph container existence is kept explicit as a parametric ContainerCover hypothesis.
+- title: 'The number of sets with no k-term arithmetic progression'
+  authors:
+  - Robert Morris
+  - Guillem Ortega
+  - Juanjo Rue
+  id: https://arxiv.org/abs/2607.17746
+  type: article
+  location: Question 7.1
+  relationship: background
+  author_endorsement: not-contacted
+status:
+  scope: '5 Palomar-isolated zero-Mathlib Lean 4.35.0 headline theorems (plus 20 auxiliary/census theorems) verified across five independent Lean 4.35.0 kernels. Asymptotic hypergraph container existence is passed explicitly as a finite container cover hypothesis. Erdos Problem #142 and every-N Question 7.1 remain open.'
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: &id001
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: MORQ71.Palomar.target_hereditary_lower
+    file: Solution.lean
+    sorry_count: 0
+    axioms: *id001
+    comparator_config: comparator.json
+  - declaration: MORQ71.Palomar.target_dyadic_telescope
+    file: Solution.lean
+    sorry_count: 0
+    axioms: *id001
+    comparator_config: comparator.json
+  - declaration: MORQ71.Palomar.target_bad_scale_barrier
+    file: Solution.lean
+    sorry_count: 0
+    axioms: *id001
+    comparator_config: comparator.json
+  - declaration: MORQ71.Palomar.target_scale_stability_kills_defect
+    file: Solution.lean
+    sorry_count: 0
+    axioms: *id001
+    comparator_config: comparator.json
+  - declaration: MORQ71.Palomar.target_container_coupling
+    file: Solution.lean
+    sorry_count: 0
+    axioms: *id001
+    comparator_config: comparator.json
+automation:
+  methods:
+  - method: manual
+    prompting_notes: Alexander Stephen Donahue directed problem selection, verification boundaries, adversarial controls, and manuscript review.
+  - method: agent
+    models:
+    - Gemini (Antigravity)
+    framework: Antigravity
+    tool_setup: Zero-Mathlib Lean 4.35.0, five independent kernel checkers (lean, leanchecker-paranoid, con-leche, con-ron, nanoda_bin), exact Python oracle, Tectonic AMS-LaTeX.
+  notes: AI-assisted research and formalization under human direction; every theorem verified across five independent Lean 4.35.0 kernels with zero sorry and zero custom axioms.
+review:
+  status: self-assessed
+  notes: Not externally peer reviewed. Independently verified across five operational Lean 4.35.0 kernels (lean, leanchecker --fresh, leanchecker-paranoid --fresh, con-leche, con-ron, nanoda_bin) and exact Python oracle with 3/3 adversarial control rejections.

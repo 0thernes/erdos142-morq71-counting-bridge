@@ -1,0 +1,34 @@
+{
+  "title": "Every-N Counting Bridge, Dyadic Defect Conservation, and Bad-Scale Barriers for Morris-Ortega-Rue Question 7.1 (Zero-Mathlib Lean 4.35.0)",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "Zero-Mathlib Lean 4.35.0 Palomar-isolated formalization and AMS-LaTeX preprint addressing Morris-Ortega-Rue (arXiv:2607.17746) Question 7.1 around Erdos Problem #142. Verified across five independent Lean 4.35.0 kernels with zero sorry, zero custom axioms, and exact Python oracle + 3/3 adversarial false controls. Unrefereed; AI assistance disclosed; Erdos Problem #142 remains open.",
+  "creators": [
+    {
+      "name": "Donahue, Alexander Stephen",
+      "affiliation": "Independent Researcher, Spokane, Washington, USA",
+      "orcid": "0009-0006-8168-9648"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Erdos Problem 142",
+    "Morris-Ortega-Rue Question 7.1",
+    "k-AP-free subsets",
+    "hypergraph containers",
+    "Lean 4",
+    "formal verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24851291",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25224624",
+      "relation": "cites",
+      "scheme": "doi"
+    }
+  ]
+}

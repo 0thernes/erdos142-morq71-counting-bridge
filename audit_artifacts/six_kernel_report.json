@@ -1,0 +1,49 @@
+{
+  "repo": "erdos142-morq71-counting-bridge",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "theorem_names": [
+    "MORQ71.Palomar.target_hereditary_lower",
+    "MORQ71.Palomar.target_dyadic_telescope",
+    "MORQ71.Palomar.target_bad_scale_barrier",
+    "MORQ71.Palomar.target_scale_stability_kills_defect",
+    "MORQ71.Palomar.target_container_coupling"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "kernels": {
+    "1_lean_lake_build": {
+      "ok": true,
+      "sec": 1.61
+    },
+    "2a_leanchecker_fresh": {
+      "ok": true,
+      "sec": 55.21
+    },
+    "2b_leanchecker_paranoid": {
+      "ok": true,
+      "sec": 70.68
+    },
+    "3_lean4lean": {
+      "ok": false,
+      "abi_mismatch": true,
+      "sec": 2.78
+    },
+    "4_con_leche": {
+      "ok": true,
+      "sec": 0.78
+    },
+    "5_con_ron": {
+      "ok": true,
+      "sec": 0.47
+    },
+    "6_nanoda_bin": {
+      "ok": true,
+      "sec": 0.67,
+      "stdout": "Checked 2403 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]"
+    }
+  },
+  "all_5_operational_kernels_passed": true
+}

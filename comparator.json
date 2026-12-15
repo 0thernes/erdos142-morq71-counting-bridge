@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "MORQ71.Palomar.target_hereditary_lower",
+    "MORQ71.Palomar.target_dyadic_telescope",
+    "MORQ71.Palomar.target_bad_scale_barrier",
+    "MORQ71.Palomar.target_scale_stability_kills_defect",
+    "MORQ71.Palomar.target_container_coupling"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "definition_names": []
+}
